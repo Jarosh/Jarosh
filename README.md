@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Jaroslav Shkarupilo profile views](https://u8views.com/api/v1/github/profiles/15754928/views/day-week-month-total-count.svg)](https://u8views.com/github/Jarosh)
+
 <!--
 **Jarosh/Jarosh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
